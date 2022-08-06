@@ -1,0 +1,1 @@
+Welcome to the Custom Notifications HTML5 wiki!
